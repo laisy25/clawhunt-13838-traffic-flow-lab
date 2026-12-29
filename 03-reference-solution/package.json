@@ -1,0 +1,17 @@
+{
+  "name": "traffic-flow-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "交通流实验室：环形道路 Nagel–Schreckenberg 仿真、基本图、信号控制与校核（参考成品）",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node tests/engine.test.js",
+    "test:browser": "node tests/run-browser-checks.mjs",
+    "verify": "node tests/engine.test.js && node tests/run-browser-checks.mjs",
+    "sync-data": "node tools/make-reference-data.cjs"
+  }
+}

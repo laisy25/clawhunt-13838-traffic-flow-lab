@@ -1,0 +1,743 @@
+{
+  "suite": "traffic-flow-browser",
+  "timestamp": "2026-12-29T09:00:49.277Z",
+  "node": "v24.14.0",
+  "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "url": "http://127.0.0.1:64074/index.html",
+  "total": 137,
+  "passed": 137,
+  "failed": 0,
+  "suiteChecks": 120,
+  "viewportChecks": 17,
+  "results": [
+    {
+      "name": "LabApp / engine / data / renderer are exposed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "document is complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "page title names the lab",
+      "pass": true,
+      "detail": "交通流实验室 · Traffic Flow Lab"
+    },
+    {
+      "name": "three canvases exist",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "all form controls have labels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "canvas has an accessible role and label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no resources come from another origin",
+      "pass": true,
+      "detail": "http://127.0.0.1:64074/styles.css | http://127.0.0.1:64074/src/engine.js | http://127.0.0.1:64074/src/data.js | http://127.0.0.1:64074/src/renderer.js | http://127.0.0.1:64074/src/app.js"
+    },
+    {
+      "name": "footer states the licenses",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "five preset buttons",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "simulation panel is the initial view",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "critical preset vehicles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "critical preset vmax",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "critical preset p",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "critical preset seed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "critical preset signal off",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reset returns to step 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "critical preset button is active",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pause button text reflects paused state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "metric card shows N / L",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "N = 36 and density subtext",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "runSteps advances exactly 300 steps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "q = density * mean speed after 300 steps",
+      "pass": true,
+      "detail": "0.49322222222222223 vs 0.4932222222222222"
+    },
+    {
+      "name": "flow is finite and positive",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "time badge shows 300 steps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ring canvas is not blank at 1440x900",
+      "pass": true,
+      "detail": "2467"
+    },
+    {
+      "name": "animation loop advances the simulation",
+      "pass": true,
+      "detail": "314"
+    },
+    {
+      "name": "reset button / API returns to step 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "single-step advances exactly 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "single-step pauses the run",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reset button click returns to step 0",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "step-once button click advances 1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "play button resumes and pause button pauses",
+      "pass": true,
+      "detail": "afterResume=false now=true"
+    },
+    {
+      "name": "speed select updates steps per second",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "speed select can return to 20",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "preset free applies density/vehicles",
+      "pass": true,
+      "detail": "{\"length\":240,\"vehicles\":12,\"vmax\":5,\"p\":0.25,\"seed\":20261229,\"signal\":{\"enabled\":false,\"cycle\":60,\"green\":30}}"
+    },
+    {
+      "name": "preset critical applies density/vehicles",
+      "pass": true,
+      "detail": "{\"length\":240,\"vehicles\":36,\"vmax\":5,\"p\":0.25,\"seed\":20261229,\"signal\":{\"enabled\":false,\"cycle\":60,\"green\":30}}"
+    },
+    {
+      "name": "preset jam applies density/vehicles",
+      "pass": true,
+      "detail": "{\"length\":240,\"vehicles\":144,\"vmax\":5,\"p\":0.25,\"seed\":20261229,\"signal\":{\"enabled\":false,\"cycle\":60,\"green\":30}}"
+    },
+    {
+      "name": "preset rule184 applies density/vehicles",
+      "pass": true,
+      "detail": "{\"length\":240,\"vehicles\":120,\"vmax\":1,\"p\":0,\"seed\":20261229,\"signal\":{\"enabled\":false,\"cycle\":60,\"green\":30}}"
+    },
+    {
+      "name": "preset signal applies density/vehicles",
+      "pass": true,
+      "detail": "{\"length\":240,\"vehicles\":72,\"vmax\":5,\"p\":0.25,\"seed\":20261229,\"signal\":{\"enabled\":true,\"cycle\":60,\"green\":30}}"
+    },
+    {
+      "name": "preset button click applies the free preset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "preset button click applies the critical preset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "vehicles slider updates config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "vehicles slider resets step",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "vmax slider updates config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "vmax output text uses km/h",
+      "pass": true,
+      "detail": "86 km/h"
+    },
+    {
+      "name": "p slider updates config",
+      "pass": true,
+      "detail": "actual=0.1 expected=0.1 tol=1e-9"
+    },
+    {
+      "name": "seed change updates config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "signal switch enables signal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "signal metrics become visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "signal-off note is hidden",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "cycle slider updates config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "green is clamped below cycle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "green slider updates config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "green fraction text updates",
+      "pass": true,
+      "detail": "绿信比 25%"
+    },
+    {
+      "name": "signal run has queued vehicles",
+      "pass": true,
+      "detail": "24.52"
+    },
+    {
+      "name": "signal run has green crossings",
+      "pass": true,
+      "detail": "30"
+    },
+    {
+      "name": "red phase never has crossings",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "queue readout is numeric",
+      "pass": true,
+      "detail": "24.52"
+    },
+    {
+      "name": "saturation readout is numeric",
+      "pass": true,
+      "detail": "2,160"
+    },
+    {
+      "name": "signal metrics hidden again for non-signal preset",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "custom config is labelled",
+      "pass": true,
+      "detail": "自定义配置"
+    },
+    {
+      "name": "no preset is pressed for a custom config",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "space toggles pause",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "space toggles pause back",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "arrow-right advances one step",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "R resets the simulation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "hash carries all simulation parameters",
+      "pass": true,
+      "detail": "#n=36&vmax=5&p=0.25&seed=20261229&sig=0&cycle=60&green=30"
+    },
+    {
+      "name": "copy-link reports a status",
+      "pass": true,
+      "detail": "参数已写入地址栏；请手动复制地址栏链接"
+    },
+    {
+      "name": "basic tab auto-runs the NS sweep",
+      "pass": true,
+      "detail": "19"
+    },
+    {
+      "name": "basic tab is selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "only the basic panel is shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "NS sweep has 19 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "NS sweep reference rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "NS sweep matches calibration-series.csv",
+      "pass": true,
+      "detail": "4.81481482461632e-9"
+    },
+    {
+      "name": "NS sweep peak is near density 0.15",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sweep table has 19 body rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sweep summary includes peak and residual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "chart canvas is drawn",
+      "pass": true,
+      "detail": "962"
+    },
+    {
+      "name": "chart has an accessible summary label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "chart height is reasonable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "scan button disables and shows a computing state while running",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "scan button re-runs the sweep and restores controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV has header + 19 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV header names flow and speed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV first data row is density 0.05",
+      "pass": true,
+      "detail": "0.0500,12,0.23725000,854.1000,4.74500000,102.4920,5.1000,854.1000"
+    },
+    {
+      "name": "CSV last data row is density 0.95",
+      "pass": true,
+      "detail": "0.9500,228,0.03714815,133.7333,0.03910331,0.8446,99.2179,133.7333"
+    },
+    {
+      "name": "hovering the chart adds a tooltip",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reference toggle redraws the chart",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rule184 sweep has 19 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rule184 sweep matches min(rho, 1-rho)",
+      "pass": true,
+      "detail": "5.551115123125783e-17"
+    },
+    {
+      "name": "rule184 mode button is pressed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rule184 summary mentions analytic comparison",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "rule184 table still has 19 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV can be generated for rule184",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sim tab becomes visible again",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "arrow keys switch tabs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "space-time tab auto-generates a diagram",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "default space-time meta",
+      "pass": true,
+      "detail": "{\"length\":240,\"density\":0.35,\"vehicles\":84,\"vmax\":5,\"p\":0.25,\"seed\":20261229,\"warmup\":100,\"steps\":480,\"signal\":{\"enabled\":false,\"cycle\":60,\"green\":30}}"
+    },
+    {
+      "name": "space-time status is populated",
+      "pass": true,
+      "detail": "已生成：ρ = 0.350（N = 84 辆）· 记录 480 步 · 信号：关。"
+    },
+    {
+      "name": "space-time canvas is drawn",
+      "pass": true,
+      "detail": "24174"
+    },
+    {
+      "name": "space-time aria-label mentions steps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "space-time PNG export is a non-trivial data URL",
+      "pass": true,
+      "detail": "261138"
+    },
+    {
+      "name": "space-time density output updates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "space-time regenerates with chosen density/signal/steps",
+      "pass": true,
+      "detail": "{\"length\":240,\"density\":0.5,\"vehicles\":120,\"vmax\":5,\"p\":0.25,\"seed\":20261229,\"warmup\":100,\"steps\":240,\"signal\":{\"enabled\":true,\"cycle\":60,\"green\":30}}"
+    },
+    {
+      "name": "space-time PNG regenerates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "verify tab is selected",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "verify button disables and shows a computing state while running",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "verify button runs the checks and re-enables itself",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all verification checks pass",
+      "pass": true,
+      "detail": "8/8"
+    },
+    {
+      "name": "eight checks are reported",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "verification table has 8 rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "verification table has only passing verdicts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "verification summary shows the overall pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "verification status reports all passed",
+      "pass": true,
+      "detail": "全部通过 · 304 ms · 8/8"
+    },
+    {
+      "name": "verification did not change the live simulation",
+      "pass": true,
+      "detail": "before=120 after=120"
+    },
+    {
+      "name": "verification rule184 max diff is tiny",
+      "pass": true,
+      "detail": "5.551115123125783e-17"
+    },
+    {
+      "name": "verification NS max diff is tiny",
+      "pass": true,
+      "detail": "4.81481482461632e-9"
+    },
+    {
+      "name": "verification signal flow matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "verification red crossings are zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "verification green crossings match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "1440x900 / sim: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1440,\"innerHeight\":900,\"docScrollWidth\":1440,\"bodyScrollWidth\":1440,\"activeTab\":\"仿真\",\"panelScrollWidth\":1440}"
+    },
+    {
+      "name": "1440x900 / basic: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1440,\"innerHeight\":900,\"docScrollWidth\":1440,\"bodyScrollWidth\":1440,\"activeTab\":\"基本图\",\"panelScrollWidth\":1320}"
+    },
+    {
+      "name": "1440x900 / spacetime: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1440,\"innerHeight\":900,\"docScrollWidth\":1440,\"bodyScrollWidth\":1440,\"activeTab\":\"时空图\",\"panelScrollWidth\":1320}"
+    },
+    {
+      "name": "1440x900 / verify: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1440,\"innerHeight\":900,\"docScrollWidth\":1440,\"bodyScrollWidth\":1440,\"activeTab\":\"校核\",\"panelScrollWidth\":1320}"
+    },
+    {
+      "name": "1024x768 / sim: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1024,\"innerHeight\":768,\"docScrollWidth\":1024,\"bodyScrollWidth\":1024,\"activeTab\":\"仿真\",\"panelScrollWidth\":1024}"
+    },
+    {
+      "name": "1024x768 / basic: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1024,\"innerHeight\":768,\"docScrollWidth\":1024,\"bodyScrollWidth\":1024,\"activeTab\":\"基本图\",\"panelScrollWidth\":1024}"
+    },
+    {
+      "name": "1024x768 / spacetime: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1024,\"innerHeight\":768,\"docScrollWidth\":1024,\"bodyScrollWidth\":1024,\"activeTab\":\"时空图\",\"panelScrollWidth\":1024}"
+    },
+    {
+      "name": "1024x768 / verify: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":1024,\"innerHeight\":768,\"docScrollWidth\":1024,\"bodyScrollWidth\":1024,\"activeTab\":\"校核\",\"panelScrollWidth\":1024}"
+    },
+    {
+      "name": "390x844 / sim: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":390,\"innerHeight\":844,\"docScrollWidth\":390,\"bodyScrollWidth\":390,\"activeTab\":\"仿真\",\"panelScrollWidth\":390}"
+    },
+    {
+      "name": "390x844 / basic: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":390,\"innerHeight\":844,\"docScrollWidth\":390,\"bodyScrollWidth\":390,\"activeTab\":\"基本图\",\"panelScrollWidth\":390}"
+    },
+    {
+      "name": "390x844 / spacetime: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":390,\"innerHeight\":844,\"docScrollWidth\":390,\"bodyScrollWidth\":390,\"activeTab\":\"时空图\",\"panelScrollWidth\":390}"
+    },
+    {
+      "name": "390x844 / verify: no horizontal overflow",
+      "pass": true,
+      "detail": "{\"innerWidth\":390,\"innerHeight\":844,\"docScrollWidth\":390,\"bodyScrollWidth\":390,\"activeTab\":\"校核\",\"panelScrollWidth\":390}"
+    },
+    {
+      "name": "deep link restores every parameter",
+      "pass": true,
+      "detail": "{\"config\":{\"length\":240,\"vehicles\":72,\"vmax\":4,\"p\":0.1,\"seed\":7,\"signal\":{\"enabled\":true,\"cycle\":40,\"green\":20}},\"tab\":\"verify\",\"hash\":\"#n=72&vmax=4&p=0.1&seed=7&sig=1&cycle=40&green=20&tab=verify\"}"
+    },
+    {
+      "name": "deep link does not log errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index.html runs directly from file://",
+      "pass": true,
+      "detail": "{\"config\":{\"length\":240,\"vehicles\":36,\"vmax\":5,\"p\":0.25,\"seed\":20261229,\"signal\":{\"enabled\":false,\"cycle\":60,\"green\":30}},\"tab\":\"sim\",\"vehicles\":36}"
+    },
+    {
+      "name": "file:// load does not log errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no browser console errors or uncaught exceptions",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [],
+  "deepLink": {
+    "config": {
+      "length": 240,
+      "vehicles": 72,
+      "vmax": 4,
+      "p": 0.1,
+      "seed": 7,
+      "signal": {
+        "enabled": true,
+        "cycle": 40,
+        "green": 20
+      }
+    },
+    "tab": "verify",
+    "hash": "#n=72&vmax=4&p=0.1&seed=7&sig=1&cycle=40&green=20&tab=verify"
+  },
+  "fileLoad": {
+    "config": {
+      "length": 240,
+      "vehicles": 36,
+      "vmax": 5,
+      "p": 0.25,
+      "seed": 20261229,
+      "signal": {
+        "enabled": false,
+        "cycle": 60,
+        "green": 30
+      }
+    },
+    "tab": "sim",
+    "vehicles": 36
+  },
+  "screenshots": [
+    "sim-critical-1440.png",
+    "sim-signal-1440.png",
+    "basic-ns-1440.png",
+    "spacetime-1440.png",
+    "spacetime-signal-1440.png",
+    "verify-1440.png",
+    "layout-1024x768.png",
+    "layout-390x844.png"
+  ]
+}

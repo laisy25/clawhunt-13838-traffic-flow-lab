@@ -1,0 +1,682 @@
+{
+  "suite": "traffic-flow-engine",
+  "timestamp": "2026-12-29T09:00:36.009Z",
+  "node": "v24.14.0",
+  "engine": "03-reference-solution/src/engine.js",
+  "total": 81,
+  "passed": 81,
+  "failed": 0,
+  "groups": [
+    {
+      "name": "A. 输入数据与嵌入副本一致",
+      "total": 6,
+      "passed": 6,
+      "failed": 0
+    },
+    {
+      "name": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "total": 23,
+      "passed": 23,
+      "failed": 0
+    },
+    {
+      "name": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "total": 25,
+      "passed": 25,
+      "failed": 0
+    },
+    {
+      "name": "D. 状态不变量与确定性",
+      "total": 11,
+      "passed": 11,
+      "failed": 0
+    },
+    {
+      "name": "E. 固定配时信号与排队",
+      "total": 10,
+      "passed": 10,
+      "failed": 0
+    },
+    {
+      "name": "F. 扫描、单位与数值稳定",
+      "total": 6,
+      "passed": 6,
+      "failed": 0
+    }
+  ],
+  "results": [
+    {
+      "group": "A. 输入数据与嵌入副本一致",
+      "name": "data.js 镜像 presets.json 的 unit/model/defaults/ui",
+      "pass": true,
+      "detail": "5 个顶层字段一致",
+      "ms": 1
+    },
+    {
+      "group": "A. 输入数据与嵌入副本一致",
+      "name": "data.js 镜像 presets.json 的 presets/sweeps/signalReference",
+      "pass": true,
+      "detail": "3 个顶层字段一致",
+      "ms": 0
+    },
+    {
+      "group": "A. 输入数据与嵌入副本一致",
+      "name": "calibration-series.csv 含 19 条 rule184 与 19 条 ns",
+      "pass": true,
+      "detail": "38 行",
+      "ms": 0
+    },
+    {
+      "group": "A. 输入数据与嵌入副本一致",
+      "name": "嵌入的 rule184 标定值与 CSV 逐行一致",
+      "pass": true,
+      "detail": "19 行数值一致（CSV 8 位小数）",
+      "ms": 0
+    },
+    {
+      "group": "A. 输入数据与嵌入副本一致",
+      "name": "嵌入的 ns 标定值与 CSV 逐行一致",
+      "pass": true,
+      "detail": "19 行数值一致（CSV 8 位小数）",
+      "ms": 0
+    },
+    {
+      "group": "A. 输入数据与嵌入副本一致",
+      "name": "嵌入的 signal-reference.json 数值一致",
+      "pass": true,
+      "detail": "expected 含 15 项",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "扫描得到 19 个密度点且与输入密度一致",
+      "pass": true,
+      "detail": "19 点",
+      "ms": 1
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "每个密度 N = round(ρ·L)",
+      "pass": true,
+      "detail": "19 点",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.05 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.050000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.10 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.100000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.15 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.150000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.20 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.200000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.25 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.250000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.30 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.300000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.35 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.350000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.40 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.400000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.45 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.450000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.50 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.500000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.55 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.450000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.60 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.400000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.65 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.350000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.70 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.300000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.75 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.250000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.80 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.200000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.85 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.150000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.90 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.100000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "ρ=0.95 的流量 = min(ρ, 1−ρ)",
+      "pass": true,
+      "detail": "q=0.050000",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "确定性极限下速度 = q/ρ 且不超过 1",
+      "pass": true,
+      "detail": "19 点满足 v=q/ρ≤1",
+      "ms": 0
+    },
+    {
+      "group": "B. 规则 184 解析解（vmax=1, p=0，L=240，预热 300，测量 900）",
+      "name": "vmax=1 时最大流量出现在 ρ=0.5",
+      "pass": true,
+      "detail": "ρ=0.5, q=0.5 辆/步",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "扫描得到 19 个密度点",
+      "pass": true,
+      "detail": "19 点",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.05 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.237250, v=4.745000",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.10 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.469718, v=4.697176",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.15 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.498648, v=3.324321",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.20 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.488310, v=2.441551",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.25 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.454625, v=1.818500",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.30 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.438343, v=1.461142",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.35 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.405861, v=1.159603",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.40 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.380815, v=0.952037",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.45 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.354134, v=0.786965",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.50 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.323417, v=0.646833",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.55 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.294074, v=0.534680",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.60 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.265606, v=0.442677",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.65 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.234958, v=0.361474",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.70 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.204190, v=0.291700",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.75 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.174204, v=0.232272",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.80 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.140347, v=0.175434",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.85 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.106926, v=0.125795",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.90 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.072264, v=0.080293",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "ρ=0.95 的流量匹配标定值",
+      "pass": true,
+      "detail": "q=0.037148, v=0.039103",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "逐点满足 q = ρ·v（测量定义一致）",
+      "pass": true,
+      "detail": "19 点残差 < 1e-12",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "NS 基本图为单峰：峰值在 ρ∈[0.10,0.25]，q(0.95)<0.5·q_peak",
+      "pass": true,
+      "detail": "峰值 ρ=0.15, q=0.4986",
+      "ms": 0
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "q(ρ=0.30, p=0.10) > q(ρ=0.30, p=0.40)",
+      "pass": true,
+      "detail": "p=0.1: 0.5712, p=0.4: 0.3275",
+      "ms": 10
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "q(ρ=0.20, vmax=5) > q(ρ=0.20, vmax=2)",
+      "pass": true,
+      "detail": "vmax=5: 0.4883, vmax=2: 0.3252",
+      "ms": 5
+    },
+    {
+      "group": "C. NS 标定序列（vmax=5, p=0.25，L=240，seed=20261229）",
+      "name": "确定性极限 p=0 且 vmax=5 时低密度自由流 q=ρ·vmax",
+      "pass": true,
+      "detail": "q=0.5 辆/步, v=5 格/步",
+      "ms": 2
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "初始化位置唯一、有序、范围合法，初速均为 vmax",
+      "pass": true,
+      "detail": "5 种密度",
+      "ms": 0
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "同 seed、同配置的初始位置完全相同",
+      "pass": true,
+      "detail": "0,4,11,16,17,18…",
+      "ms": 0
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "不同 seed 的初始位置不同",
+      "pass": true,
+      "detail": "seed 77 ≠ 78",
+      "ms": 1
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "运行 1000 步期间每 100 步状态合法（4 种密度）",
+      "pass": true,
+      "detail": "4×1000 步，无重复占格/越界",
+      "ms": 22
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "相同 seed 运行 500 步后状态哈希一致",
+      "pass": true,
+      "detail": "hash=4f1417ef",
+      "ms": 4
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "不同 seed 运行 500 步后状态哈希不同",
+      "pass": true,
+      "detail": "4f1417ef ≠ 2c71f2a9",
+      "ms": 4
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "随机减速确实改变状态（与 p=0 对比）",
+      "pass": true,
+      "detail": "p=0: ebde476d, p=0.25: 2f2c99ab",
+      "ms": 1
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "每步车辆数守恒（测量前后 N 不变）",
+      "pass": true,
+      "detail": "N=96",
+      "ms": 3
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "q = ρ·v 在 8 组配置下残差 < 1e-12",
+      "pass": true,
+      "detail": "8 组",
+      "ms": 21
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "配置归一化对越界值做收敛",
+      "pass": true,
+      "detail": "{\"length\":40,\"vmax\":8,\"p\":1,\"seed\":4294967295,\"density\":1,\"vehicles\":40,\"signal\":{\"enabled\":true,\"cycle\":6,\"green\":5}}",
+      "ms": 1
+    },
+    {
+      "group": "D. 状态不变量与确定性",
+      "name": "validateState 能发现重复占格与越界速度",
+      "pass": true,
+      "detail": "velocity out of range: 99 | duplicate cell: 33",
+      "ms": 0
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "相位函数：周期 60 / 绿 30 的绿红切换正确",
+      "pass": true,
+      "detail": "0–29 绿，30–59 红，60 绿",
+      "ms": 0
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "信号关闭时相位恒为 free",
+      "pass": true,
+      "detail": "130 步均为 free",
+      "ms": 0
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "测量窗内红灯期间无车辆通过检测断面",
+      "pass": true,
+      "detail": "红灯通过 0，绿灯通过 228",
+      "ms": 9
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "信号场景标定：流量/速度/排队/停驶数",
+      "pass": true,
+      "detail": "q=0.252319, v=0.8411, queue=17.801, sat=0.506667",
+      "ms": 7
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "绿灯饱和流 = 绿灯通过数 / 绿灯步数",
+      "pass": true,
+      "detail": "0.506667 辆/绿步 = 1824 辆/小时",
+      "ms": 5
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "有信号时流量低于无信号（ρ=0.3）",
+      "pass": true,
+      "detail": "无信号 0.4383 → 有信号 0.2523",
+      "ms": 9
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "有信号时平均排队高于无信号",
+      "pass": true,
+      "detail": "无信号 4.961 → 有信号 17.801",
+      "ms": 11
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "信号下每 100 步状态仍合法（无碰撞/越界）",
+      "pass": true,
+      "detail": "600 步，N=72",
+      "ms": 3
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "红灯约束：测量窗口内红步增加立即通过数为 0",
+      "pass": true,
+      "detail": "90 个红灯步",
+      "ms": 2
+    },
+    {
+      "group": "E. 固定配时信号与排队",
+      "name": "队列只统计断面之前 40 格内的停驶车辆",
+      "pass": true,
+      "detail": "200 步一致",
+      "ms": 1
+    },
+    {
+      "group": "F. 扫描、单位与数值稳定",
+      "name": "sweep 两次运行逐点完全相同",
+      "pass": true,
+      "detail": "3 点一致",
+      "ms": 9
+    },
+    {
+      "group": "F. 扫描、单位与数值稳定",
+      "name": "单位换算：q×3600、v×21.6、ρ×1000/6",
+      "pass": true,
+      "detail": "q=1719.60 veh/h, v=51.59 km/h",
+      "ms": 0
+    },
+    {
+      "group": "F. 扫描、单位与数值稳定",
+      "name": "rule184Flow 边界值正确",
+      "pass": true,
+      "detail": "0/0.3/0.7/1",
+      "ms": 0
+    },
+    {
+      "group": "F. 扫描、单位与数值稳定",
+      "name": "极端参数（ρ=0.95、vmax=8、p=1）无 NaN/越界",
+      "pass": true,
+      "detail": "3 组极端配置",
+      "ms": 8
+    },
+    {
+      "group": "F. 扫描、单位与数值稳定",
+      "name": "界面允许范围边界（N=1/240、vmax=1/6、p=0/0.5、信号 20/5 与 120/115）",
+      "pass": true,
+      "detail": "1/1/0；240/6/0.5；199/6/0.5",
+      "ms": 12
+    },
+    {
+      "group": "F. 扫描、单位与数值稳定",
+      "name": "hashState 是 8 位十六进制且对顺序敏感",
+      "pass": true,
+      "detail": "9298f641",
+      "ms": 0
+    }
+  ],
+  "calibration": {
+    "rule184Peak": {
+      "density": 0.5,
+      "vehicles": 120,
+      "flowPerStep": 0.5,
+      "flowVehPerHour": 1800,
+      "meanSpeed": 1,
+      "meanSpeedKmh": 21.6,
+      "delayPercent": 0,
+      "analytic": 0.5
+    },
+    "nsPeak": {
+      "density": 0.15,
+      "vehicles": 36,
+      "flowPerStep": 0.4986481481481482,
+      "flowVehPerHour": 1795.1333333333334,
+      "meanSpeed": 3.324320987654321,
+      "meanSpeedKmh": 71.80533333333334,
+      "delayPercent": 33.51358024691358,
+      "analytic": null
+    },
+    "signal": {
+      "config": {
+        "length": 240,
+        "vmax": 5,
+        "p": 0.25,
+        "seed": 20261229,
+        "density": 0.3,
+        "vehicles": 72,
+        "signal": {
+          "enabled": true,
+          "cycle": 60,
+          "green": 30
+        }
+      },
+      "warmup": 300,
+      "steps": 900,
+      "density": 0.3,
+      "vehicles": 72,
+      "vmax": 5,
+      "p": 0.25,
+      "seed": 20261229,
+      "flowPerStep": 0.25231944444444443,
+      "flowVehPerHour": 908.3499999999999,
+      "crossingRate": 0.25333333333333335,
+      "meanSpeed": 0.8410648148148148,
+      "meanSpeedCells": 0.8410648148148148,
+      "meanSpeedKmh": 18.166999999999998,
+      "delayPercent": 83.1787037037037,
+      "meanStopped": 45.29666666666667,
+      "meanQueue": 17.801111111111112,
+      "signal": {
+        "enabled": true,
+        "cycle": 60,
+        "green": 30,
+        "greenCrossings": 228,
+        "redCrossings": 0,
+        "greenSteps": 450,
+        "redSteps": 450,
+        "greenFraction": 0.5,
+        "saturationFlowPerGreenStep": 0.5066666666666667,
+        "saturationFlowVehPerHour": 1824.0000000000002
+      },
+      "identityResidual": 0
+    }
+  }
+}

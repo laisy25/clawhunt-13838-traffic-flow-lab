@@ -1,0 +1,45 @@
+{
+  "schema": "traffic-flow-lab-signal-reference/1.0",
+  "config": {
+    "length": 240,
+    "density": 0.3,
+    "vmax": 5,
+    "p": 0.25,
+    "seed": 20261229,
+    "signal": {
+      "enabled": true,
+      "cycle": 60,
+      "green": 30
+    }
+  },
+  "warmup": 300,
+  "measure": 900,
+  "tolerances": {
+    "flowPerStep": 0.005,
+    "meanSpeed": 0.005,
+    "meanStopped": 0.05,
+    "meanQueue": 0.05,
+    "greenCrossings": 2,
+    "redCrossings": 0,
+    "greenSteps": 0,
+    "saturationFlowPerGreenStep": 0.005
+  },
+  "expected": {
+    "density": 0.3,
+    "vehicles": 72,
+    "flowPerStep": 0.25231944444444443,
+    "flowVehPerHour": 908.3499999999999,
+    "meanSpeed": 0.8410648148148148,
+    "meanSpeedKmh": 18.166999999999998,
+    "delayPercent": 83.1787037037037,
+    "meanStopped": 45.29666666666667,
+    "meanQueue": 17.801111111111112,
+    "greenCrossings": 228,
+    "redCrossings": 0,
+    "greenSteps": 450,
+    "redSteps": 450,
+    "saturationFlowPerGreenStep": 0.5066666666666667,
+    "saturationFlowVehPerHour": 1824.0000000000002
+  },
+  "note": "以下数值由本单参考引擎按 presets.json 中 signalReference 配置、warmup=300、measure=900 计算（含初始化与每车每步随机数消耗顺序）。"
+}
